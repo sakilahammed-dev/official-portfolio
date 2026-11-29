@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Official Portfolio of Sakil Ahammed • Full-Stack AI & Automation Architect engineering resilient autonomous AI ecosystems, intelligent multi-agent swarms, and enterprise workflow architectures.",
   keywords: [
     "Sakil Ahammed",
-    "শাকিল আহাম্মেদ",
+    "শাকিল আহম্মেদ",
     "Sakil Ahammed AI",
     "Full-Stack AI & Automation Architect",
     "AI Automation Architect",
@@ -84,7 +84,7 @@ const jsonLd = {
       "@id": "https://ai.sakilahammed.workers.dev/#person",
       name: "Sakil Ahammed",
       alternateName: [
-        "শাকিল আহাম্মেদ",
+        "শাকিল আহম্মেদ",
         "Sakil Ahammed AI",
         "sakilahammed-dev",
         "Sakil"
