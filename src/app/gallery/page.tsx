@@ -15,6 +15,27 @@ interface VideoProject {
 
 const videoProjects: VideoProject[] = [
   {
+    id: "business-motion-automation",
+    localSrc: "/videos/business_motion_automation.mp4",
+    title: "Smart Business Automation Motion",
+    subtitle: "3D Motion Design • Enterprise Process Automation",
+    thumb: "/images/projects/business_motion_thumb.png",
+  },
+  {
+    id: "google-flow-motion",
+    localSrc: "/videos/google_flow_motion_graphics.mp4",
+    title: "Google Flow Motion Explainer",
+    subtitle: "Kinetic Motion Graphics • Next-Gen AI Workflow",
+    thumb: "/images/projects/google_flow_thumb.png",
+  },
+  {
+    id: "sakil-stage-vocal",
+    localSrc: "/videos/sakil_ahammed_stage_performance.mp4",
+    title: "Cinematic Stage Performance • Sakil Ahammed",
+    subtitle: "Studio Live Vocals • Multilingual Subtitled Reel",
+    thumb: "/images/projects/sakil_stage_thumb.png",
+  },
+  {
     id: "ai-automation-promo",
     localSrc: "/videos/ai_business_automation_promo.mp4",
     title: "AI Business Automation Promo",
