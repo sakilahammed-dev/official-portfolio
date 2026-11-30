@@ -312,8 +312,145 @@ const flagshipProjects: ProjectItem[] = [
     }
   },
   {
-    id: "tutorbari",
+    id: "3d-style-portfolio",
     number: "03",
+    title: "3D Cyberpunk Portfolio (থ্রি-ডি সাইবারপাঙ্ক পোর্টফোলিও)",
+    subtitle: "Executive 3D Spatial WebGL Portfolio & Interactive Architecture Environment",
+    category: "Creative Tech & 3D WebGL",
+    description: "Immersive cyber-themed 3D spatial portfolio engineered with Three.js r177, React Three Fiber, Draco geometry compression, and interactive mesh-mounted React systems.",
+    media: "/images/projects/3d_portfolio_showcase.png",
+    posterImage: "/images/projects/3d_portfolio_showcase.png",
+    isVideo: false,
+    filterType: "website",
+    badge: "WebGL & 3D Spatial Architecture",
+    accentColor: "#EF4444",
+    liveUrl: "https://3d.sakilahammed.workers.dev",
+    githubUrl: "https://github.com/sakilahammed-dev/3d-style-portfolio",
+    details: {
+      tagline: "ত্রিমাত্রিক স্পেশাল কম্পিউটিং ও ইন্টারঅ্যাক্টিভ ওয়েবজিএল মেস-মাউন্টেড ডিজিটাল আর্কিটেকচার",
+      overview: "থ্রি-ডি সাইবারপাঙ্ক পোর্টফোলিও (3D Interactive Cyberpunk Portfolio) হলো শাকিল আহাম্মেদ কর্তৃক গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা একটি অভিনব ত্রিমাত্রিক স্পেশাল ওয়েব অ্যাপ্লিকেশন। প্রচলিত ফ্ল্যাট ২ডি ওয়েবসাইটের সীমাবদ্ধতা ভেঙে এটি ব্যবহারকারীকে একটি নিওন-আলোকিত সাইবারপাঙ্ক নগরে নিয়ে যায়—যেখানে থ্রি.জেএস (Three.js), রিঅ্যাক্ট থ্রি ফাইবার (R3F) ও ড্রাকো কম্প্রেশনের সমন্বয়ে সরাসরি থ্রি-ডি মেসের উপরে রিঅ্যাক্ট এইচটিএমএল ইন্টারফেস মাউন্ট করা হয়েছে। এতে ইন্টারেক্টিভ ভেন্ডিং মেশিন, রেট্রো আর্কেড অডিও প্লেয়ার এবং বাস্তবসম্মত সাউন্ডস্কেপ সমন্বিত রয়েছে।",
+      vision: "ভবিষ্যতের ওয়েব অভিজ্ঞতাকে সাধারণ স্ক্রোলিং পেইজ থেকে রূপান্তর করে সম্পূর্ণ ত্রিমাত্রিক স্পেশাল অভিজ্ঞতায় উন্নীত করা—যেখানে হাই-পারফরম্যান্স ওয়েবজিএল রেন্ডারিং, রেট্রো-ফিউচারিস্টিক আর্কিটেকচার এবং মসৃণ ইউজার ইন্টারঅ্যাকশনের মেলবন্ধনে প্রযুক্তিগত সক্ষমতার অনন্য দৃষ্টান্ত স্থাপিত হয়।",
+      challenge: "ওয়েব ব্রাউজারে ভারী থ্রি-ডি মডেল, টেক্সচার ও শেডার রেন্ডারিং করার ক্ষেত্রে ব্যাপক জিপিইউ মেমোরি খরচ, ফ্রেম ড্রপ এবং দীর্ঘ ইনিশিয়াল লোডিং টাইমের কারণে ব্যবহারকারী হতাশ হয়ে পড়ে। এছাড়া থ্রি-ডি স্পেসের নির্দিষ্ট অবজেক্টে ক্লিক করে ডায়নামিক এইচটিএমএল ও ফর্ম হ্যান্ডল করা এবং মোবাইল থেকে ডেস্কটপ পর্যন্ত মসৃণ ফ্রেমরেট বজায় রাখা অত্যন্ত জটিল ইঞ্জিনিয়ারিং চ্যালেঞ্জ।",
+      solution: "গুগল ড্রাকো (Draco) জ্যামিতি কম্প্রেশন ও ১৬x অ্যানিসোট্রপিক টেক্সচার অপ্টিমাইজেশন প্রয়োগ করে জিএলটিএফ মডেল সাইজ ৮০% পর্যন্ত কমিয়ে আনা হয়েছে। রিঅ্যাক্ট থ্রি ড্রে (Drei) এইচটিএমএল পোর্টাল ও অপ্টিমাইজড রেকাস্টিং পাইপলাইনের মাধ্যমে থ্রি-ডি অবজেক্টের সাথে রিঅ্যাক্ট কম্পোনেন্ট মাউন্ট করা হয়েছে। জিএসএপি (GSAP) ক্যামেরা স্মুথ ইন্টারপোলেশন, সিআরটি স্ক্যানলাইন শেডার্স এবং ক্লাউডফ্লেয়ার ওয়ার্কার্স এজ হোস্টিং নিশ্চিত করে আল্ট্রা-লো ল্যাটেন্সিতে ৬০-১২০ এফপিএস ফ্লুইড পারফরম্যান্স।",
+      metrics: [
+        { label: "Rendering Rate", value: "60-120 FPS Fluid" },
+        { label: "Draco Compression", value: "-80% Asset Size" },
+        { label: "3D Engine", value: "Three.js r177 & R3F" },
+        { label: "Camera Physics", value: "GSAP Spatial Lerp" },
+        { label: "Edge CDN", value: "Cloudflare Workers" },
+        { label: "Audio Engine", value: "Web Audio Spatial API" }
+      ],
+      keyFeatures: [
+        "পূর্ণাঙ্গ ত্রিমাত্রিক সাইবারপাঙ্ক দৃশ্য ও ড্রাকো কমপ্রেসড জিএলটিএফ আর্কিটেকচার",
+        "থ্রি-ডি মেস মাউন্টেড রিঅ্যাক্ট কম্পোনেন্টস ও রিয়েলটাইম রেকাস্টিং ইঞ্জিন",
+        "জিএসএপি (GSAP) ক্যামেরা ট্রানজিশন ও ইন্টেলিজেন্ট ফোকাস স্মুথিং",
+        "ইন্টারেক্টিভ থ্রি-ডি ভেন্ডিং মেশিন ও রোটেটিং সোডা ক্যান শোকেস",
+        "রেট্রো আর্কেড অডিও প্লেয়ার ও ওয়েব অডিও ভিজ্যুয়ালাইজার ইন্টারফেস",
+        "কাস্টম সিআরটি স্ক্যানলাইন শেডার্স ও রেট্রো গ্লিচ টাইপোগ্রাফি প্রি-লোডার",
+        "বহুভাষিক আর্কিটেকচার (ইংরেজি, স্প্যানিশ ও বাংলা ৩-ভাষা ডায়নামিক সুইচ)",
+        "ক্লাউডফ্লেয়ার ওয়ার্কার্স স্ট্যাটিক এজ ডেপ্লয়মেন্ট ও জিরো ডাউনটাইম হোস্টিং"
+      ],
+      modules: [
+        {
+          title: "স্পেশাল ওয়েবজিএল ও ড্রাকো জিএলটিএফ রেন্ডারিং ইঞ্জিন",
+          subtitle: "Three.js r177, R3F & Draco Geometry Compression",
+          description: "ব্রাউজার হার্ডওয়্যার অ্যাকসিলারেশন সর্বোচ্চ ব্যবহারের জন্য অপ্টিমাইজড সিন গ্রাফ। ভারী থ্রি-ডি ভবনের জ্যামিতি ড্রাকো অ্যালগরিদমে কম্প্রেস করে দ্রুত ব্যান্ডউইথ ডাউনলোড ও ইনস্ট্যান্ট জিপিইউ আপলোড নিশ্চিত করা হয়েছে।",
+          highlights: [
+            "হাই-রেজোলিউশন ১৬x অ্যানিসোট্রপিক টেক্সচার ও পিবিআর মেটেরিয়ালস",
+            "অপ্টিমাইজড লাইটিং ও কমপ্যাক্ট ড্রাকো ডিকোডার পাইপলাইন",
+            "জিপিইউ বাফার অপ্টিমাইজেশন ও জিরো ফ্রেম-ড্রপ ড্র-কলস"
+          ]
+        },
+        {
+          title: "মেস-মাউন্টেড রিঅ্যাক্ট এইচটিএমএল ইন্টারফেস",
+          subtitle: "Drei Html Overlay & 3D Spatial Plane Projection",
+          description: "সাধারণ ক্যানভাস লেয়ারের উপরে শুধু ফ্ল্যাট বক্স নয়, বরং ত্রিমাত্রিক সিনগ্রাফের নির্দিষ্ট ভবনের মনিটর বা ভেন্ডিং স্ক্রিনের ভেতরে রিঅ্যাক্ট স্টেটফুল কম্পোনেন্ট মাউন্ট করা হয়েছে।",
+          highlights: [
+            "রে-কাস্টিং ইন্টারসেকশন ডিটেকশন ও কার্সর হোভার রিয়্যাক্টিভিটি",
+            "থ্রি-ডি স্পেস থেকে ২ডি ডম ট্রানজিশন ও রেসপনসিভ ম্যাপিং",
+            "ইন্টারঅ্যাক্টিভ ফর্ম, লিংক ও বাটন ইনপুট প্রসেসিং"
+          ]
+        },
+        {
+          title: "জিএসএপি ক্যামেরা কন্ট্রোল ও স্মুথ স্পেশাল ট্রাভার্সাল",
+          subtitle: "GSAP Timeline & Quaternion Camera Transitions",
+          description: "ব্যবহারকারী যেকোনো ইন্টারেক্টিভ পয়েন্ট বা সাইন বোর্ডে ক্লিক করলে ক্যামেরা কোনো জার্ক ছাড়াই নিখুঁত ট্র্যাজেক্টোরি এবং রোটেশনে টার্গেট অবজেক্টের সামনে জুম ইন করে।",
+          highlights: [
+            "অরবিট কন্ট্রোলস ও কাস্টম ক্যামেরা পজিশন ইন্টারপোলেশন",
+            "স্মুথ ড্যাম্পিং ও অ্যাক্সিলারেশন কার্ভস",
+            "ওয়ান-ক্লিক ক্যামেরা রিসেট ও গ্লোবাল সিন ভিউয়ার"
+          ]
+        },
+        {
+          title: "ইন্টারেক্টিভ থ্রি-ডি ভেন্ডিং মেশিন ও ক্যান ইঞ্জিন",
+          subtitle: "3D Product Selection & Physics Simulation",
+          description: "সাইবারপাঙ্ক শহরের ভেন্ডিং মেশিনে প্রতিটি প্রজেক্টকে একটি থ্রি-ডি সোডা ক্যান হিসেবে উপস্থাপন করা হয়েছে। ক্যান সিলেক্ট করলে তা স্বয়ংক্রিয়ভাবে স্পিন করে এবং পূর্ণাঙ্গ কেস স্টাডি স্ক্রিন ওপেন করে।",
+          highlights: [
+            "ডায়নামিক থ্রি-ডি ক্যান টেক্সচারিং ও রোটেশনাল মেকানিক্স",
+            "প্রজেক্ট ক্যাটালগ কারোজেল ও পেজিনেশন স্টেট মেশিন",
+            "ইনস্ট্যান্ট মোডাল ডিটেইলস ও লাইভ ডেমো কানেক্টিভিটি"
+          ]
+        },
+        {
+          title: "রেট্রো আর্কেড অডিও প্লেয়ার ও সাউন্ড গ্রাফ",
+          subtitle: "Web Audio API Spatial Graph & Soundtrack Engine",
+          description: "সাইবারপাঙ্ক পরিবেশকে প্রাণবন্ত করতে এতে রয়েছে একটি স্বয়ংসম্পূর্ণ মিউজিক আর্কেড ক্যাবিনেট। ব্যবহারকারী ভলিউম, ট্র্যাক পরিবর্তন এবং রিয়েলটাইম অডিও ফ্রিকোয়েন্সি ভিজ্যুয়ালাইজার দেখতে পারেন।",
+          highlights: [
+            "ওয়েব অডিও এপিআই ইন্টিগ্রেশন ও রিয়েলটাইম অডিও বার্স",
+            "অ্যাম্বিয়েন্ট সাউন্ডস্কেপ ও ইসলামিক নাশিদ সাউন্ডট্র্যাক কালেকশন",
+            "ইন্টারেক্টিভ সাউন্ড এফেক্টস ও মাস্টার ভলিউম কন্ট্রোল"
+          ]
+        },
+        {
+          title: "সিআরটি স্ক্যানলাইন শেডার ও ক্লাউডফ্লেয়ার এজ ইনফ্রাস্ট্রাকচার",
+          subtitle: "Custom Post-Processing & Global Edge Deployment",
+          description: "রেট্রো ভিএইচএস নান্দনিকতার জন্য কাস্টম সিআরটি স্ক্যানলাইন লিনিয়ার গ্রেডিয়েন্ট এবং ফ্লিকার শেডার যুক্ত করা হয়েছে। সম্পূর্ণ সাইটটি ক্লাউডফ্লেয়ার ওয়ার্কার্সের গ্লোবাল এজ নেটওয়ার্কে হোস্ট করা।",
+          highlights: [
+            "সিএসএস ও ক্যানভাস লেভেলের অপ্টিমাইজড সিআরটি ফ্লিকার অ্যালগরিদম",
+            "রেকর্ড মোড কাউন্টার ও রেট্রো গ্লিচ টাইপোগ্রাফি",
+            "ক্লাউডফ্লেয়ার ওয়ার্কার্স গ্লোবাল সিডিএন দিয়ে সাব-সেকেন্ড গ্লোবাল ডেলিভারি"
+          ]
+        }
+      ],
+      workflow: [
+        {
+          step: "০১",
+          title: "সাইবারপাঙ্ক থ্রি-ডি ওয়ার্ল্ডে প্রবেশ",
+          desc: "সিআরটি স্টার্ট ইন্টারফেসের মাধ্যমে ইউজার থ্রি-ডি স্পেসে প্রবেশ করেন এবং ড্রাকো অপ্টিমাইজড বিল্ডিং ও নিওন সাইন লোড হয়।"
+        },
+        {
+          step: "০২",
+          title: "স্পেশাল নেভিগেশন ও ক্যামেরা ট্রাভার্সাল",
+          desc: "অরবিট ড্র্যাগ বা ইন্টারেক্টিভ নিওন সাইনবোর্ডে ক্লিকের মাধ্যমে ক্যামেরা স্মুথলি নির্দিষ্ট ফোকাস এরিয়ায় ট্রান্সফার হয়।"
+        },
+        {
+          step: "০৩",
+          title: "মেস স্ক্রিনে প্রজেক্ট ও অডিও অন্বেষণ",
+          desc: "ভেন্ডিং মেশিন বা আর্কেড ক্যাবিনেট থেকে রিঅ্যাক্ট মাউন্টেড স্ক্রিনের মাধ্যমে প্রজেক্ট ক্যাটালগ ও মিউজিক ট্র্যাক সিলেক্ট করা যায়।"
+        },
+        {
+          step: "০৪",
+          title: "কেস স্টাডি ও লাইভ প্রোডাকশন কানেকশন",
+          desc: "প্রজেক্টের পূর্ণাঙ্গ প্রযুক্তিগত বিবরণ, সোর্স কোড ও লাইভ ডেপ্লয়মেন্ট সাইটে সরাসরি সুইচ করার সুযোগ নিশ্চিত হয়।"
+        }
+      ],
+      techStack: [
+        "Three.js (r177)",
+        "React 19",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "GSAP (GreenSock)",
+        "Draco Geometry Compression",
+        "WebGL & GLTF 2.0",
+        "Tailwind CSS",
+        "Vite",
+        "Cloudflare Workers"
+      ]
+    }
+  },
+  {
+    id: "tutorbari",
+    number: "04",
     title: "TutorBari.com (টিউটরবাড়ি)",
     subtitle: "AI-Powered Verified Tutor Marketplace & Automated Operations Platform",
     category: "EdTech & Marketplace Platform",
@@ -449,7 +586,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "ss-iqra-pure-food",
-    number: "04",
+    number: "05",
     title: "SS Iqra Pure Food (এস এস ইকরা পিওর ফুড)",
     subtitle: "D2C Pure Food E-Commerce Platform & Automated Telegram Operational OS",
     category: "Full-Stack Web & Automation",
@@ -563,7 +700,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "jibongori",
-    number: "05",
+    number: "06",
     title: "JibonGori (জীবনগড়ি)",
     subtitle: "Unified National Education-to-Career Platform (4 Integrated Ecosystems)",
     category: "Enterprise System & Platform",
@@ -675,7 +812,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "coffee-house",
-    number: "06",
+    number: "07",
     title: "Coffee House (কফি হাউস)",
     subtitle: "Artisan Specialty Coffee & Boutique Café Web Experience",
     category: "Specialty Hospitality & Web Experience",
@@ -1429,7 +1566,7 @@ export default function UnseenWebGLGallery() {
           setIsHovered(false);
           setHoveredProject(null);
         }}
-        className="hidden md:block relative w-full h-[210vh] bg-white select-none cursor-none"
+        className="hidden md:block relative w-full h-[275vh] bg-white select-none cursor-none"
       >
         {/* Sticky 100vh Viewport Container */}
         <div className="sticky top-0 h-[100dvh] w-full overflow-hidden flex flex-col justify-between bg-white cursor-none">
