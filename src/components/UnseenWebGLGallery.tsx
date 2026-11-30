@@ -328,7 +328,7 @@ const flagshipProjects: ProjectItem[] = [
     githubUrl: "https://github.com/sakilahammed-dev/3d-style-portfolio",
     details: {
       tagline: "ত্রিমাত্রিক স্পেশাল কম্পিউটিং ও ইন্টারঅ্যাক্টিভ ওয়েবজিএল মেস-মাউন্টেড ডিজিটাল আর্কিটেকচার",
-      overview: "থ্রি-ডি সাইবারপাঙ্ক পোর্টফোলিও (3D Interactive Cyberpunk Portfolio) হলো শাকিল আহাম্মেদ কর্তৃক গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা একটি অভিনব ত্রিমাত্রিক স্পেশাল ওয়েব অ্যাপ্লিকেশন। প্রচলিত ফ্ল্যাট ২ডি ওয়েবসাইটের সীমাবদ্ধতা ভেঙে এটি ব্যবহারকারীকে একটি নিওন-আলোকিত সাইবারপাঙ্ক নগরে নিয়ে যায়—যেখানে থ্রি.জেএস (Three.js), রিঅ্যাক্ট থ্রি ফাইবার (R3F) ও ড্রাকো কম্প্রেশনের সমন্বয়ে সরাসরি থ্রি-ডি মেসের উপরে রিঅ্যাক্ট এইচটিএমএল ইন্টারফেস মাউন্ট করা হয়েছে। এতে ইন্টারেক্টিভ ভেন্ডিং মেশিন, রেট্রো আর্কেড অডিও প্লেয়ার এবং বাস্তবসম্মত সাউন্ডস্কেপ সমন্বিত রয়েছে।",
+      overview: "থ্রি-ডি সাইবারপাঙ্ক পোর্টফোলিও (3D Interactive Cyberpunk Portfolio) হলো শাকিল আহম্মেদ কর্তৃক গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা একটি অভিনব ত্রিমাত্রিক স্পেশাল ওয়েব অ্যাপ্লিকেশন। প্রচলিত ফ্ল্যাট ২ডি ওয়েবসাইটের সীমাবদ্ধতা ভেঙে এটি ব্যবহারকারীকে একটি নিওন-আলোকিত সাইবারপাঙ্ক নগরে নিয়ে যায়—যেখানে থ্রি.জেএস (Three.js), রিঅ্যাক্ট থ্রি ফাইবার (R3F) ও ড্রাকো কম্প্রেশনের সমন্বয়ে সরাসরি থ্রি-ডি মেসের উপরে রিঅ্যাক্ট এইচটিএমএল ইন্টারফেস মাউন্ট করা হয়েছে। এতে ইন্টারেক্টিভ ভেন্ডিং মেশিন, রেট্রো আর্কেড অডিও প্লেয়ার এবং বাস্তবসম্মত সাউন্ডস্কেপ সমন্বিত রয়েছে।",
       vision: "ভবিষ্যতের ওয়েব অভিজ্ঞতাকে সাধারণ স্ক্রোলিং পেইজ থেকে রূপান্তর করে সম্পূর্ণ ত্রিমাত্রিক স্পেশাল অভিজ্ঞতায় উন্নীত করা—যেখানে হাই-পারফরম্যান্স ওয়েবজিএল রেন্ডারিং, রেট্রো-ফিউচারিস্টিক আর্কিটেকচার এবং মসৃণ ইউজার ইন্টারঅ্যাকশনের মেলবন্ধনে প্রযুক্তিগত সক্ষমতার অনন্য দৃষ্টান্ত স্থাপিত হয়।",
       challenge: "ওয়েব ব্রাউজারে ভারী থ্রি-ডি মডেল, টেক্সচার ও শেডার রেন্ডারিং করার ক্ষেত্রে ব্যাপক জিপিইউ মেমোরি খরচ, ফ্রেম ড্রপ এবং দীর্ঘ ইনিশিয়াল লোডিং টাইমের কারণে ব্যবহারকারী হতাশ হয়ে পড়ে। এছাড়া থ্রি-ডি স্পেসের নির্দিষ্ট অবজেক্টে ক্লিক করে ডায়নামিক এইচটিএমএল ও ফর্ম হ্যান্ডল করা এবং মোবাইল থেকে ডেস্কটপ পর্যন্ত মসৃণ ফ্রেমরেট বজায় রাখা অত্যন্ত জটিল ইঞ্জিনিয়ারিং চ্যালেঞ্জ।",
       solution: "গুগল ড্রাকো (Draco) জ্যামিতি কম্প্রেশন ও ১৬x অ্যানিসোট্রপিক টেক্সচার অপ্টিমাইজেশন প্রয়োগ করে জিএলটিএফ মডেল সাইজ ৮০% পর্যন্ত কমিয়ে আনা হয়েছে। রিঅ্যাক্ট থ্রি ড্রে (Drei) এইচটিএমএল পোর্টাল ও অপ্টিমাইজড রেকাস্টিং পাইপলাইনের মাধ্যমে থ্রি-ডি অবজেক্টের সাথে রিঅ্যাক্ট কম্পোনেন্ট মাউন্ট করা হয়েছে। জিএসএপি (GSAP) ক্যামেরা স্মুথ ইন্টারপোলেশন, সিআরটি স্ক্যানলাইন শেডার্স এবং ক্লাউডফ্লেয়ার ওয়ার্কার্স এজ হোস্টিং নিশ্চিত করে আল্ট্রা-লো ল্যাটেন্সিতে ৬০-১২০ এফপিএস ফ্লুইড পারফরম্যান্স।",
@@ -1054,7 +1054,7 @@ export default function UnseenWebGLGallery() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [layoutKey, setLayoutKey] = useState(0);
 
-  // Lock background scroll and pause Lenis while project case study modal is open
+  // Lock background scroll, pause Lenis, and enable Escape key to close while project case study modal is open
   useEffect(() => {
     if (selectedProject) {
       document.body.style.overflow = "hidden";
@@ -1067,11 +1067,20 @@ export default function UnseenWebGLGallery() {
         (window as any).lenis.start();
       }
     }
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && selectedProject) {
+        setSelectedProject(null);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+
     return () => {
       document.body.style.overflow = "";
       if (typeof window !== "undefined" && (window as any).lenis) {
         (window as any).lenis.start();
       }
+      window.removeEventListener("keydown", handleKeyDown);
     };
   }, [selectedProject]);
 
@@ -1667,7 +1676,7 @@ export default function UnseenWebGLGallery() {
                 aria-label="Close dialog"
                 className="w-10 h-10 rounded-full border border-[#111111]/15 text-[#111111] hover:bg-[#111111] hover:text-white transition-colors flex items-center justify-center font-bold text-sm shrink-0 cursor-pointer"
               >
-                ✕
+                <X className="w-4 h-4" />
               </button>
             </div>
 
