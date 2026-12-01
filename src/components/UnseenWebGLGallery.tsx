@@ -198,8 +198,144 @@ const flagshipProjects: ProjectItem[] = [
     }
   },
   {
-    id: "al-muallim-os",
+    id: "usman-madrasa",
     number: "02",
+    title: "Usman Madrasa (উসমান মাদরাসা)",
+    subtitle: "Official Madrasa Web Platform & Central Administrative OS",
+    category: "Institutional Web & Admin OS",
+    description: "Full-stack institutional web platform and role-based central administrative control OS for Usman Ibn Affan (Ra:) Tahfizul Quran Madrasa, engineered with Next.js 15, React 19, Cloudflare D1, and Workers KV.",
+    media: "/images/projects/usman_madrasa_showcase.png",
+    posterImage: "/images/projects/usman_madrasa_showcase.png",
+    isVideo: false,
+    filterType: "website",
+    badge: "Official Production System",
+    accentColor: "#0F766E",
+    liveUrl: "https://web.usmanmadrasa.workers.dev",
+    githubUrl: "https://github.com/sakilahammed-dev/usman-madrasa",
+    details: {
+      tagline: "দ্বীনি আদর্শ ও আধুনিক শিক্ষার সমন্বয়ে নির্মিত পূর্ণাঙ্গ প্রাতিষ্ঠানিক ওয়েব প্ল্যাটফর্ম ও অ্যাডমিন কন্ট্রোল ওএস",
+      overview: "উসমান ইবনে আফ্ফান (রা:) তাহফিজুল কুরআন মাদরাসা (Usman Madrasa) হলো ঢাকার তুরাগ অঞ্চলে অবস্থিত একটি স্বনামধন্য দ্বীনি ও আধুনিক সমন্বিত শিক্ষা প্রতিষ্ঠানের জন্য শাকিল আহম্মেদ দ্বারা গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা পূর্ণাঙ্গ ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন এবং কেন্দ্রীয় প্রশাসনিক নিয়ন্ত্রণ ড্যাশবোর্ড। এটি প্রচলিত স্থির তথ্যভিত্তিক ওয়েবসাইটের সীমাবদ্ধতা ভেঙে একটি জীবন্ত, রিয়েল-টাইম ক্লাউড-ব্যাকড প্ল্যাটফর্ম হিসেবে নির্মিত—যেখানে সাধারণ অভিভাবক থেকে শুরু করে মুহতামিম ও শিক্ষক কাউন্সিল একক সিস্টেমে যাবতীয় প্রাতিষ্ঠানিক কার্যক্রম পরিচালনা করতে পারেন।",
+      vision: "দ্বীনি শিক্ষা প্রতিষ্ঠানের পবিত্র আমানত ও শৃঙ্খলাকে আধুনিক ক্লাউড কম্পিউটিং ও স্বচ্ছ ডিজিটাল গভর্ন্যান্সের সাথে যুক্ত করা—যাতে দেশ-বিদেশের অভিভাবকগণ ঘরে বসেই মাদরাসার পাঠ্যক্রম, ফি কাঠামো, শিক্ষক তালিকা ও নোটিশ বোর্ড দেখতে পারেন এবং অনলাইনে ভর্তি ও চাকরির আবেদন সম্পন্ন করতে পারেন।",
+      challenge: "প্রচলিত মাদরাসা ওয়েবসাইটগুলো সাধারণত স্ট্যাটিক এইচটিএমএল পেজ হওয়ায় জরুরি নোটিশ প্রকাশ, নতুন শিক্ষকের তথ্য হালনাগাদ, ব্যানার স্লাইডার পরিবর্তন কিংবা মাসিক ফি তালিকা আপডেট করতে প্রতিবার ডেভেলপারের ওপর নির্ভর করতে হয়। এছাড়া অনলাইন প্রি-এডমিশন ফরম, শিক্ষক নিয়োগের সিভি সংগ্রহ এবং ছবি ও ভিডিও গ্যালারি ব্যবস্থাপনার জন্য কোনো নিরাপদ ও সহজলভ্য বাংলা অ্যাডমিন প্যানেল না থাকায় প্রশাসনিক কাজে ব্যাপক বিঘ্ন ঘটে।",
+      solution: "Next.js 15 App Router, React 19 এবং TypeScript ব্যবহার করে একটি পূর্ণাঙ্গ দ্বিস্তরীয় সিস্টেম তৈরি করা হয়েছে: (১) দ্রুতগতির বাংলা প্রাতিষ্ঠানিক পাবলিক পোর্টাল, এবং (২) ৮টি সুসংগঠিত ট্যাবসমৃদ্ধ কেন্দ্রীয় অ্যাডমিন কন্ট্রোল ড্যাশবোর্ড (/admin)। Cloudflare D1 SQLite ডেটাবেজ, Workers KV মিডিয়া স্টোরেজ এবং HMAC-SHA256 সাইনড কুকি অথেনটিকেশনের সমন্বয়ে সার্ভারলেস এজ-এ শতভাগ পারসিস্টেন্স ও নিরাপত্তা নিশ্চিত করা হয়েছে।",
+      metrics: [
+        { label: "Architecture", value: "Next.js 15 + React 19" },
+        { label: "Edge Storage", value: "Cloudflare D1 & KV" },
+        { label: "Admin Modules", value: "8 Live Control Tabs" },
+        { label: "Session Security", value: "HMAC-SHA256 + PIN" },
+        { label: "Media Streaming", value: "HTTP 206 Byte-Range" },
+        { label: "Deployment", value: "OpenNext Workers" }
+      ],
+      keyFeatures: [
+        "ডায়নামিক হোমপেজ ও একাডেমিক পোর্টাল (নূরানী, নাজেরা, হিফজুল কুরআন ও জেনারেল শাখা)",
+        "অ্যাডমিন ড্যাশবোর্ড থেকে রিয়েল-টাইম হিরো ব্যানার স্লাইডার নিয়ন্ত্রণ ও অর্ডারিং",
+        "বালক ও বালিকা উভয় শাখার শিক্ষকমণ্ডলীর প্রোফাইল, পদবি ও ছবি ম্যানেজমেন্ট",
+        "আবাসিক, ডে-কেয়ার ও অনাবাসিক শাখার পূর্ণাঙ্গ ফি কাঠামো ও বেফাক চার্জ এডিটর",
+        "ক্যাটাগরি ও গুরুত্ব ভিত্তিক নোটিশ বোর্ড, পিডিএফ সংযুক্তি এবং লাইভ নোটিশ টিকার",
+        "স্থিরচিত্র ও এইচটিটিপি বাইট-রেঞ্জ (HTTP 206) ভিডিও গ্যালারি অ্যালবাম সিস্টেম",
+        "অনলাইন প্রি-এডমিশন আবেদন, অভিভাবক ইনকোয়ারি ও ক্যারিয়ার সিভি সংগ্রহ পোর্টাল",
+        "এইচম্যাক-এসএইচএ২৫৬ সেশন অথেনটিকেশন, মাস্টার রিকভারি পিন ও Cloudflare D1/KV সিঙ্ক"
+      ],
+      modules: [
+        {
+          title: "প্রাতিষ্ঠানিক পাবলিক পোর্টাল ও একাডেমিক কাঠামো",
+          subtitle: "Public Institutional Portal & Dynamic Content Sync",
+          description: "নূরানী, নাজেরা, হিফজুল কুরআন, হিফজ রিভিশন এবং প্লে থেকে ৫ম শ্রেণির সমন্বিত জেনারেল শিক্ষার বিস্তারিত সিলেবাস, দৈনিক রুটিন, বালক-বালিকা পৃথক ক্যাম্পাসের তথ্য ও মুহতামিমের বাণী অত্যন্ত নান্দনিক বাংলা টাইপোগ্রাফিতে উপস্থাপন করা হয়েছে।",
+          highlights: [
+            "রিয়েল-টাইম ডায়নামিক নোটিশ টিকার ও হিরো স্লাইডার",
+            "ডাউনলোডযোগ্য পিডিএফ ভর্তি ফরম ও অভিভাবক নির্দেশিকা",
+            "আবাসিক, ডে-কেয়ার ও অনাবাসিক শাখার স্বচ্ছ তুলনামূলক গাইড"
+          ]
+        },
+        {
+          title: "৮-মডিউল কেন্দ্রীয় প্রশাসনিক কন্ট্রোল ড্যাশবোর্ড",
+          subtitle: "Role-Based Central Administrative OS (/admin)",
+          description: "মাদরাসার মুহতামিম ও দায়িত্বশীল শিক্ষকদের জন্য কোনো কোডিং জ্ঞান ছাড়াই সম্পূর্ণ ওয়েবসাইট পরিচালনার সহজ ও নিরাপদ বাংলা কন্ট্রোল প্যানেল। ওভারভিউ থেকে শুরু করে স্লাইডার, শিক্ষক, ফি, নোটিশ, ছবি, ভিডিও এবং আবেদনপত্র সবই এক জায়গা থেকে নিয়ন্ত্রণযোগ্য।",
+          highlights: [
+            "ওভারভিউ ড্যাশবোর্ডে লাইভ রেকর্ড কাউন্টার ও সরাসরি দ্রুত নেভিগেশন",
+            "রিয়েল-টাইম ক্রাড (CRUD) অপারেশন ও তাৎক্ষণিক পাবলিক ওয়েবসাইট আপডেট",
+            "মোবাইল ড্রয়ার ও ডেস্কটপ সাইডবার প্যারিটি সহ রেসপনসিভ লেআউট"
+          ]
+        },
+        {
+          title: "ক্লাউডফ্লেয়ার ডি-ওয়ান ও ওয়ার্কার্স কেভি এজ পারসিস্টেন্স",
+          subtitle: "Hybrid Cloudflare D1 + Workers KV Storage Layer",
+          description: "লোকালাইজড JSON ফাইল সিস্টেম এবং প্রোডাকশনে Cloudflare D1 রিলেশনাল এজ ডেটাবেজ ও Workers KV বাইনারি স্টোরেজের দ্বৈত আর্কিটেকচার। এর ফলে সার্ভারলেস ক্লাউডফ্লেয়ার এনভায়রনমেন্টে কোনো ডেটা বা আপলোডকৃত মিডিয়া হারানোর ঝুঁকি নেই।",
+          highlights: [
+            "স্বয়ংক্রিয় ডি-ওয়ান স্কিমা ইনিশিয়ালাইজেশন ও ডিফল্ট সিড ডাটা প্রোটেকশন",
+            "২৪ মেগাবাইট পর্যন্ত ভিডিও এবং ২০ মেগাবাইট পর্যন্ত ছবি/পিডিএফ আপলোড",
+            "লোকাল ডেভেলপমেন্ট ও প্রোডাকশন ওয়ার্কার্স রানটাইমের নিরবচ্ছিন্ন সমন্বয়"
+          ]
+        },
+        {
+          title: "অনলাইন প্রি-এডমিশন, ক্যারিয়ার ও অভিভাবক বার্তা পাইপলাইন",
+          subtitle: "Digital Admission, Career CV & Inquiry Workflow",
+          description: "অভিভাবকগণ অনলাইনে শিক্ষার্থীর তথ্য দিয়ে প্রি-এডমিশন ও ভর্তি আবেদন জমা দিতে পারেন, এবং যোগ্য শিক্ষক-স্টাফ প্রার্থীগণ সরাসরি সিভি পিডিএফ আপলোড করে চাকরির আবেদন করতে পারেন। প্রতিটি আবেদন সরাসরি অ্যাডমিন ড্যাশবোর্ডের 'আবেদন ও সিভি' ট্যাবে সংরক্ষিত হয়।",
+          highlights: [
+            "ভর্তি আবেদন, চাকরির সিভি ও অভিভাবক ইনকোয়ারির পৃথক ডেটা ট্যাব",
+            "ড্যাশবোর্ড থেকে সরাসরি আবেদনকারীর আপলোডকৃত সিভি ও তথ্য পর্যালোচনা",
+            "অপ্রয়োজনীয় রেকর্ড মুছে ফেললে সংশ্লিষ্ট কেভি ফাইল স্বয়ংক্রিয় ক্লিনআপ"
+          ]
+        },
+        {
+          title: "স্বচ্ছ ফি কাঠামো, নোটিশ ও শিক্ষক ডিরেক্টরি ইঞ্জিন",
+          subtitle: "Dynamic Fee Matrix, Notice Board & Faculty Directory",
+          description: "শিক্ষাবর্ষভিত্তিক ভর্তি ফি, মাসিক খোরাকী, ডে-কেয়ার বেতন, বেফাক বোর্ড ফি এবং সামারি কার্ডসমূহ ড্যাশবোর্ড থেকে ডায়নামিকভাবে সম্পাদনা করা যায়। পাশাপাশি বালক ও বালিকা শাখার শিক্ষকমণ্ডলীর সিরিয়াল ও বিভাগ অনুযায়ী প্রদর্শন নিয়ন্ত্রণ করা হয়।",
+          highlights: [
+            "১৮+ ফি আইটেম ও শর্তাবলীর ডায়নামিক টেবিল ও সামারি কার্ড কন্ট্রোল",
+            "বালক ও বালিকা শাখার শিক্ষকদের অর্ডারিং ও বিভাগীয় ব্যাজ ফিল্টারিং",
+            "গুরুত্বপূর্ণ নোটিশ হাইলাইট ও পিডিএফ বিজ্ঞপ্তি ডাউনলোড সাপোর্ট"
+          ]
+        },
+        {
+          title: "এইচম্যাক-এসএইচএ২৫৬ সেশন সুরক্ষা ও বাইট-রেঞ্জ মিডিয়া প্রক্সি",
+          subtitle: "Cryptographic Auth, PIN Recovery & HTTP 206 Streaming",
+          description: "প্রতিটি অ্যাডমিন API রুট সার্ভার-সাইড ক্রিপ্টোগ্রাফিক টোকেন ভেরিফিকেশনের মাধ্যমে সুরক্ষিত। পাসওয়ার্ড ভুলে গেলে মাস্টার রিকভারি পিন দিয়ে রিসেটের সুবিধা এবং আপলোডকৃত ভিডিও ও ছবির জন্য /uploads/[...path] স্ট্রিমিং প্রক্সি যুক্ত রয়েছে।",
+          highlights: [
+            "৭-দিনের মেয়াদযুক্ত HMAC-SHA256 বেস৬৪ইউআরএল সেশন টোকেন ও HttpOnly কুকি",
+            "ড্যাশবোর্ডের ভেতর থেকে পাসওয়ার্ড পরিবর্তন ও মাস্টার রিকভারি পিন ভেরিফিকেশন",
+            "HTTP 206 Partial Content বাইট-রেঞ্জ সাপোর্টে দ্রুত ভিডিও প্লেব্যাক"
+          ]
+        }
+      ],
+      workflow: [
+        {
+          step: "০১",
+          title: "পাবলিক ওয়েবসাইটে মাদরাসা তথ্য ও ফি অন্বেষণ",
+          desc: "অভিভাবক ও ভিজিটরগণ হোমপেজ থেকে মাদরাসার বিভাগ, শিক্ষকবৃন্দ, নোটিশ এবং আবাসিক-অনাবাসিক ফি কাঠামো পর্যালোচনা করেন।"
+        },
+        {
+          step: "০২",
+          title: "অনলাইন প্রি-এডমিশন বা ক্যারিয়ার আবেদন",
+          desc: "আগ্রহী অভিভাবক অনলাইন ভর্তি ফরম পূরণ করেন অথবা শিক্ষক প্রার্থী সিভি সংযুক্ত করে আবেদন সাবমিট করেন।"
+        },
+        {
+          step: "০৩",
+          title: "ক্লাউডফ্লেয়ার ডি-ওয়ান ও কেভি স্টোরেজ সিঙ্ক",
+          desc: "API এন্ডপয়েন্টের মাধ্যমে ইনপুট ভ্যালিডেট হয়ে ডেটা Cloudflare D1 টেবিলে এবং আপলোডকৃত ফাইল Workers KV-তে সংরক্ষিত হয়।"
+        },
+        {
+          step: "০৪",
+          title: "অ্যাডমিন কন্ট্রোল ড্যাশবোর্ড থেকে রিয়েল-টাইম ব্যবস্থাপনা",
+          desc: "মুহতামিম ও প্রশাসন /admin পোর্টালে লগইন করে আবেদন পর্যালোচনা, নতুন নোটিশ, স্লাইডার বা শিক্ষক তথ্য মুহূর্তেই হালনাগাদ করেন।"
+        }
+      ],
+      techStack: [
+        "Next.js 15 (App Router)",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Cloudflare D1 (Edge SQL)",
+        "Cloudflare Workers KV",
+        "OpenNext Cloudflare Adapter",
+        "HMAC-SHA256 Session Auth",
+        "Lucide React Icons"
+      ]
+    }
+  },
+  {
+    id: "al-muallim-os",
+    number: "03",
     title: "Al-Mu'allim OS (আল-মুয়াল্লিম ওএস)",
     subtitle: "Enterprise Multi-Tenant Madrasa Management Platform & Shariah Financial OS",
     category: "Enterprise System & Fintech",
@@ -313,7 +449,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "3d-style-portfolio",
-    number: "03",
+    number: "04",
     title: "3D Portfolio (থ্রি-ডি পোর্টফোলিও)",
     subtitle: "Executive 3D Spatial WebGL Portfolio & Interactive Architecture Environment",
     category: "Creative Tech & 3D WebGL",
@@ -450,7 +586,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "tutorbari",
-    number: "04",
+    number: "05",
     title: "TutorBari.com (টিউটরবাড়ি)",
     subtitle: "AI-Powered Verified Tutor Marketplace & Automated Operations Platform",
     category: "EdTech & Marketplace Platform",
@@ -586,7 +722,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "ss-iqra-pure-food",
-    number: "05",
+    number: "06",
     title: "SS Iqra Pure Food (এস এস ইকরা পিওর ফুড)",
     subtitle: "D2C Pure Food E-Commerce Platform & Automated Telegram Operational OS",
     category: "Full-Stack Web & Automation",
@@ -700,7 +836,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "jibongori",
-    number: "06",
+    number: "07",
     title: "JibonGori (জীবনগড়ি)",
     subtitle: "Unified National Education-to-Career Platform (4 Integrated Ecosystems)",
     category: "Enterprise System & Platform",
@@ -812,7 +948,7 @@ const flagshipProjects: ProjectItem[] = [
   },
   {
     id: "coffee-house",
-    number: "07",
+    number: "08",
     title: "Coffee House (কফি হাউস)",
     subtitle: "Artisan Specialty Coffee & Boutique Café Web Experience",
     category: "Specialty Hospitality & Web Experience",
