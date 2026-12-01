@@ -78,7 +78,8 @@ const flagshipProjects: ProjectItem[] = [
     badge: "Official Production System",
     accentColor: "#F97316",
     liveUrl: "https://unnotokhabar.sakilahammed.workers.dev",
-    githubUrl: "https://github.com/sakilahammed-dev/unnoto-khabar",
+    isPrivateRepo: true,
+    privateRepoLabel: "Private Client Repo (সুরক্ষিত)",
     details: {
       tagline: "স্বাস্থ্যসম্মত ও বিশুদ্ধ খাদ্য নিশ্চিতকরণে আধুনিক ফুল-স্ট্যাক ই-কমার্স ইকোসিস্টেম",
       overview: "উন্নত খাবার (Unnoto Khabar) হলো বাংলাদেশের মানুষের কাছে ভেজালমুক্ত খাঁটি ও অর্গানিক খাদ্যপণ্য পৌঁছে দেওয়ার জন্য শাকিল আহম্মেদ দ্বারা গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা একটি পূর্ণাঙ্গ ফুল-স্ট্যাক ই-কমার্স প্ল্যাটফর্ম। এটি প্রচলিত জটিল অনলাইন শপিংয়ের বিকল্প হিসেবে নির্মিত, যেখানে কোনো অপ্রয়োজনীয় অ্যাকাউন্ট রেজিস্ট্রেশন বা পাসওয়ার্ডের ঝামেলা ছাড়াই যে কেউ মাত্র এক ক্লিকে ক্যাশ অন ডেলিভারিতে অর্ডার করতে পারেন।",
