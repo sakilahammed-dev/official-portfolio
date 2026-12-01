@@ -10,6 +10,7 @@ import {
   Github,
   Globe,
   Layers,
+  Lock,
   ShieldCheck,
   Sparkles,
   Workflow,
@@ -55,6 +56,8 @@ interface ProjectItem {
   filterType: "ai-automation" | "website" | "app" | "motion-video" | "business-solver";
   liveUrl?: string;
   githubUrl?: string;
+  isPrivateRepo?: boolean;
+  privateRepoLabel?: string;
   badge?: string;
   accentColor?: string;
   details?: ProjectDetails;
@@ -211,7 +214,8 @@ const flagshipProjects: ProjectItem[] = [
     badge: "Official Production System",
     accentColor: "#0F766E",
     liveUrl: "https://web.usmanmadrasa.workers.dev",
-    githubUrl: "https://github.com/sakilahammed-dev/usman-madrasa",
+    isPrivateRepo: true,
+    privateRepoLabel: "Private Client Repo (সুরক্ষিত)",
     details: {
       tagline: "দ্বীনি আদর্শ ও আধুনিক শিক্ষার সমন্বয়ে নির্মিত পূর্ণাঙ্গ প্রাতিষ্ঠানিক ওয়েব প্ল্যাটফর্ম ও অ্যাডমিন কন্ট্রোল ওএস",
       overview: "উসমান ইবনে আফ্ফান (রা:) তাহফিজুল কুরআন মাদরাসা (Usman Madrasa) হলো ঢাকার তুরাগ অঞ্চলে অবস্থিত একটি স্বনামধন্য দ্বীনি ও আধুনিক সমন্বিত শিক্ষা প্রতিষ্ঠানের জন্য শাকিল আহম্মেদ দ্বারা গ্রাউন্ড-আপ থেকে ডিজাইন ও ডেভেলপ করা পূর্ণাঙ্গ ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন এবং কেন্দ্রীয় প্রশাসনিক নিয়ন্ত্রণ ড্যাশবোর্ড। এটি প্রচলিত স্থির তথ্যভিত্তিক ওয়েবসাইটের সীমাবদ্ধতা ভেঙে একটি জীবন্ত, রিয়েল-টাইম ক্লাউড-ব্যাকড প্ল্যাটফর্ম হিসেবে নির্মিত—যেখানে সাধারণ অভিভাবক থেকে শুরু করে মুহতামিম ও শিক্ষক কাউন্সিল একক সিস্টেমে যাবতীয় প্রাতিষ্ঠানিক কার্যক্রম পরিচালনা করতে পারেন।",
@@ -1958,7 +1962,7 @@ export default function UnseenWebGLGallery() {
                     লাইভ ওয়েবসাইট দেখুন ↗
                   </a>
                 )}
-                {selectedProject.githubUrl && (
+                {selectedProject.githubUrl ? (
                   <a
                     href={selectedProject.githubUrl}
                     target="_blank"
@@ -1967,7 +1971,18 @@ export default function UnseenWebGLGallery() {
                   >
                     সোর্স কোড (GitHub) ↗
                   </a>
-                )}
+                ) : selectedProject.isPrivateRepo ? (
+                  <span
+                    title="প্রাতিষ্ঠানিক নিরাপত্তা ও ক্লায়েন্ট প্রাইভেসির জন্য সোর্স কোড প্রাইভেট রাখা হয়েছে"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#111111]/15 bg-[#111111]/[0.03] text-[#333333] text-sm font-medium tracking-wide select-none"
+                  >
+                    <Lock
+                      className="w-4 h-4 shrink-0"
+                      style={{ color: selectedProject.accentColor || "#0F766E" }}
+                    />
+                    {selectedProject.privateRepoLabel || "Private Client Repo (সুরক্ষিত)"}
+                  </span>
+                ) : null}
               </div>
               <button
                 onClick={() => setSelectedProject(null)}
